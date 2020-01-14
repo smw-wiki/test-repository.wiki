@@ -1,1 +1,3 @@
-You're on the markdown version of the wiki
+You're browsing the markdown version of the wiki
+
+Example Text
